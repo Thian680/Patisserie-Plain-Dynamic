@@ -44,7 +44,7 @@ router.post("/", requireAdmin, (req, res) => {
     })
 });
 
-router.put("/", requireAdmin, (req, res) => {
+router.put("/:id", requireAdmin, (req, res) => {
     const { id } = req.params;
     const { name, message } = req.body;
 
